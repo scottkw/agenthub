@@ -99,7 +99,7 @@ Full author audit:
 ```
 $ git log --format='%an <%ae>' main..HEAD | sort -u
 Alexandre Castro <im.alexandre07@gmail.com>
-Ken Scott <kenscott@gmail.com>
+Ken Scott <support@eightabyte.com>
 $ git log --format='%an' main..HEAD | grep -c "Alexandre Castro"
 3
 ```
